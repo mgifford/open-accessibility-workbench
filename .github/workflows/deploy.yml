@@ -39,7 +39,7 @@ jobs:
       # SPA fallback: copy index.html to 404.html so deep hash routes and
       # unknown paths still load the app shell.
       - run: cp dist/index.html dist/404.html
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
